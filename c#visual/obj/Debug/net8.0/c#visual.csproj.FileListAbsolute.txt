@@ -1,0 +1,14 @@
+C:\Users\ACER\Desktop\c#visual\bin\Debug\net8.0\c#visual.exe
+C:\Users\ACER\Desktop\c#visual\bin\Debug\net8.0\c#visual.deps.json
+C:\Users\ACER\Desktop\c#visual\bin\Debug\net8.0\c#visual.runtimeconfig.json
+C:\Users\ACER\Desktop\c#visual\bin\Debug\net8.0\c#visual.dll
+C:\Users\ACER\Desktop\c#visual\bin\Debug\net8.0\c#visual.pdb
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.AssemblyInfo.cs
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.dll
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\refint\c#visual.dll
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.pdb
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\c#visual.genruntimeconfig.cache
+C:\Users\ACER\Desktop\c#visual\obj\Debug\net8.0\ref\c#visual.dll
